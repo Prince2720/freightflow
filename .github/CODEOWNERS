@@ -1,0 +1,10 @@
+# Replace @person-a and @person-b with real GitHub usernames
+/services/ml/        @person-a
+/services/agent/     @person-a
+/services/core/      @person-b
+/services/tracking/  @person-b
+/services/worker/    @person-b @person-a
+/frontend/           @person-b
+/libs/               @person-b
+/infra/              @person-b
+/contracts/          @person-a @person-b

@@ -1,0 +1,1 @@
+{"event_id":"uuid","event_type":"shipment.booked","version":1,"tenant_id":"uuid","aggregate_id":"uuid","sequence":1,"occurred_at":"ISO-8601 UTC","correlation_id":"uuid","data":{}}
