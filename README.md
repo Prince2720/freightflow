@@ -3,25 +3,27 @@
 Starter repository. Only health checks and a mock delay prediction work today.
 
 ## Who does what
-**A** = Prince2720 (ML and agents). **B** = @saketanalyst-eng (platform). **Both** = agree together.
+- **Prince2720**: ML and agents
+- **saketanalyst-eng**: platform
+- **Both**: agree together
 
 | Path | What goes here | Owner |
 |---|---|---|
-| `services/ml` | Delay, ETA, price models; prediction API | A |
-| `services/agent` | LangGraph workflows, approvals, LLM gateway | A |
-| `services/core` | Identity, customers, carriers, shipments, billing | B |
-| `services/tracking` | Shipment events and timeline | B |
-| `services/worker` | Notifications, file processing jobs | B (A adds OCR and extraction) |
-| `frontend` | Next.js portals | B |
-| `libs/platform` | Auth, logging, outbox only | B |
-| `infra` | Docker Compose, deployment | B (A reviews) |
+| `services/ml` | Delay, ETA, price models; prediction API | Prince2720 |
+| `services/agent` | LangGraph workflows, approvals, LLM gateway | Prince2720 |
+| `services/core` | Identity, customers, carriers, shipments, billing | saketanalyst-eng |
+| `services/tracking` | Shipment events and timeline | saketanalyst-eng |
+| `services/worker` | Notifications, file processing jobs | saketanalyst-eng (Prince2720 adds OCR) |
+| `frontend` | Next.js portals | saketanalyst-eng |
+| `libs/platform` | Auth, logging, outbox only | saketanalyst-eng |
+| `infra` | Docker Compose, deployment | saketanalyst-eng (Prince2720 reviews) |
 | `contracts` | API and event formats | Both |
 | `.github` | CI, code owners, PR template | Both |
 | `docs` | Git guide and decisions | Both |
 
 ## Flow
-    frontend (B) -> core (B) -> ml (A): "what is the delay risk?"
-    core / tracking (B) -> events -> agent (A) -> proposes action -> a person approves -> core (B) executes
+    frontend (saketanalyst-eng) -> core (saketanalyst-eng) -> ml (Prince2720): "what is the delay risk?"
+    core / tracking (saketanalyst-eng) -> events -> agent (Prince2720) -> proposes action -> a person approves -> core executes
 
 The frontend, events and agent are planned and not built yet.
 
@@ -32,13 +34,13 @@ The frontend, events and agent are planned and not built yet.
 Core: http://localhost:8000/health  ML: http://localhost:8001/docs
 
 ## Build order
-| Stage | A | B |
+| Stage | Prince2720 | saketanalyst-eng |
 |---|---|---|
 | 1 | Audit dataset | Database and login |
 | 2 | Baseline model | Shipment APIs |
 | 3 | Replace mock prediction | Portal; core calls ML |
 | 4 | Events and risk alerts | Tracking and publishing events |
 | 5 | Agent with approval | Approval screen |
-| 6 | Testing and deployment together | |
+| 6 | Testing and deployment together | Testing and deployment together |
 
 Start with `docs/GIT_GUIDE.md`.
