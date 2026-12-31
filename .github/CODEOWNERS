@@ -1,10 +1,10 @@
 # Replace @person-a and @person-b with real GitHub usernames
-/services/ml/        @person-a
-/services/agent/     @person-a
-/services/core/      @person-b
-/services/tracking/  @person-b
-/services/worker/    @person-b @person-a
-/frontend/           @person-b
-/libs/               @person-b
-/infra/              @person-b
-/contracts/          @person-a @person-b
+/services/ml/        @Prince2720
+/services/agent/    @Prince2720
+/services/core/      @saketanalyst-eng
+/services/tracking/  @saketanalyst-eng
+/services/worker/    @saketanalyst-eng @Prince2720
+/frontend/           @saketanalyst-eng
+/libs/               @saketanalyst-eng
+/infra/              @saketanalyst-eng
+/contracts/         @Prince2720 @person-b
