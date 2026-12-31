@@ -3,7 +3,7 @@
 Starter repository. Only health checks and a mock delay prediction work today.
 
 ## Who does what
-**A** = Prince2720 (ML and agents). **B** = friend-username (platform). **Both** = agree together.
+**A** = Prince2720 (ML and agents). **B** = @saketanalyst-eng (platform). **Both** = agree together.
 
 | Path | What goes here | Owner |
 |---|---|---|
